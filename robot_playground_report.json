@@ -1,0 +1,1214 @@
+{
+    "uri": "robot_playground.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2025-11-01T05:36:56.670Z",
+    "issues": {
+        "numErrors": 200,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/0/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/1/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/2/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/3/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/4/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/5/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/6/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/7/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/8/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/9/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/10/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/11/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/12/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/13/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/14/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/15/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/16/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/17/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/18/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/19/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/20/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/21/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/22/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/23/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/24/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/25/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/26/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/27/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/28/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/29/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/30/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/31/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/32/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/33/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/34/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/35/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/36/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/37/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/38/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/39/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/40/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/41/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/42/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/43/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/44/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/45/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/46/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/47/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/48/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/49/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/50/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/51/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/52/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/53/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/54/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/55/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/56/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/57/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/58/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/59/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/60/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/61/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/62/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/63/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/64/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/65/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/66/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/67/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/68/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/69/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/70/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/71/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/72/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/73/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/74/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/75/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/76/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/77/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/78/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/79/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/80/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/81/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/82/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/83/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/84/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/85/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/86/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/87/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/88/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/89/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/90/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/91/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/92/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/93/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/94/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/95/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/96/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/97/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/98/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/99/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/100/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/101/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/102/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/103/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/104/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/105/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/106/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/107/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/108/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/109/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/110/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/111/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/112/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/113/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/114/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/115/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/116/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/117/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/118/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/119/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/120/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/121/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/122/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/123/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/124/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/125/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/126/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/127/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/128/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/129/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/130/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/131/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/132/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/133/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/134/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/135/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/136/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/137/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/138/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/139/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/140/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/141/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/142/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/143/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/144/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/145/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/146/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/147/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/148/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/149/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/150/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/151/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/152/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/153/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/154/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/155/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/156/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/157/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/158/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/159/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/160/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/161/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/162/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/163/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/164/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/165/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/166/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/167/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/168/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/169/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/170/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/171/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/172/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/173/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/174/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/175/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/176/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/177/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/178/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/179/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/180/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/181/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/182/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/183/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/184/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/185/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/186/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/187/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/188/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/189/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/190/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/191/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/192/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/193/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/194/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/195/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/196/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/197/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/198/output"
+            },
+            {
+                "code": "ANIMATION_SAMPLER_ACCESSOR_WITH_BYTESTRIDE",
+                "message": "bufferView.byteStride must not be defined for buffer views used by animation sampler accessors.",
+                "severity": 0,
+                "pointer": "/animations/0/samplers/199/output"
+            }
+        ],
+        "truncated": true
+    }
+}
